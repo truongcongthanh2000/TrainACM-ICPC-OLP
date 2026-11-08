@@ -27,6 +27,11 @@
 2. #### Silver Medal ICPC 2019 Vietnam Southern Provincial Contest (rank 17th)
 
 ## ACM-ICPC in season 2023-Now
+## 2026 ICPC Vietnam National Contest (Date: 09/11/2025 - 8/12 Problems)
+[Link contest](https://oj.vnoi.info/contest/icpc26_na)
+
+[Code](https://github.com/truongcongthanh2000/TrainACM-ICPC-OLP/tree/master/2026%20ICPC%20Vietnam%20National%20Contest)
+
 ## 2025 ICPC Vietnam National Contest (Date: 09/11/2025 - 8/12 Problems)
 [Link contest](https://oj.vnoi.info/contest/icpc25_national)
 
